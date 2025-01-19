@@ -1,0 +1,124 @@
+[
+    {
+        "id": 1,
+        "name":" BURGER",
+        "price": 200,
+        "image": "images/img.png"
+    },
+    {
+        "id": 2,
+        "name":" DRINKS",
+        "price": 250,
+        "image": "images/img1.png"
+    },
+    {
+        "id": 3,
+        "name":" PIZZA",
+        "price": 290,
+        "image": "images/img2.PNG"
+    },
+    {
+        "id": 4,
+        "name":" FRENCE FRIES",
+        "price": 200,
+        "image": "images/img3.png"
+    },
+    {
+        "id": 5,
+        "name":" NOODLES",
+        "price": 300,
+        "image": "images/img4.png"
+    },
+    {
+        "id": 6,
+        "name":" BRIYANI",
+        "price": 250,
+        "image": "images/img5.png"
+    },
+    {
+        "id": 7,
+        "name":" CHICKEN FRY",
+        "price": 180,
+        "image": "images/img6.png"
+    },
+    {
+        "id": 8,
+        "name":" PANNER CURRY",
+        "price": 300,
+        "image": "images/img7.png"
+    },
+    {
+        "id": 9,
+        "name":" ICE CREAMS",
+        "price": 250,
+        "image": "images/img8.png"
+    },
+    {
+        "id": 10,
+        "name":" CAKES",
+        "price": 250,
+        "image": "images/img9.png"
+    },
+    {
+        "id": 11,
+        "name":" FRUIT SALAD",
+        "price": 200,
+        "image": "images/img10.png"
+    },
+    {
+        "id": 12,
+        "name":" PANI PURI",
+        "price": 50,
+        "image": "images/img11.png"
+    },
+    {
+        "id": 13,
+        "name":" PAV BHAJI",
+        "price": 150,
+        "image": "images/img12.png"
+    },
+   
+    {
+        "id": 14,
+        "name":" PAN CAKES",
+        "price": 100,
+        "image": "images/img13.png"
+    },
+    {
+        "id": 15,
+        "name":" FRIED RICE",
+        "price": 100,
+        "image": "images/img14.png"
+    },
+    {
+        "id": 16,
+        "name":" CHICKEN WINGS",
+        "price": 250,
+        "image": "images/img15.png"
+    },
+    {
+        "id": 17,
+        "name":" SANDWICH",
+        "price": 150,
+        "image": "images/img16.jpg"
+    },
+    {
+        "id": 18,
+        "name":" MUTTON CURRY",
+        "price": 150,
+        "image": "images/img17.png"
+    },
+    {
+        "id": 19,
+        "name":" BUTTER NAAN",
+        "price": 50,
+        "image": "images/img18.png"
+    },
+    {
+        "id": 20,
+        "name":" SOMOSA",
+        "price": 200,
+        "image": "images/img19.png"
+    }
+
+]
